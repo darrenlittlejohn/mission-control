@@ -2,6 +2,8 @@
 
 This project is a local browser-based dashboard UI for managing agentic workflows and projects.
 
+![Mission Control Screenshot](docs/mission-control-screenshot.jpg)
+
 ## Overview
 
 - Inspired by the reference video and snapshots provided by Darren Littlejohn.
